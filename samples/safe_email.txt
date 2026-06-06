@@ -1,0 +1,13 @@
+From: "GitHub Notifications" <noreply@github.com>
+Subject: Your pull request was merged
+
+Hi there,
+
+Your pull request #42 "Fix navbar alignment on mobile" has been merged into main.
+
+You can view the changes here:
+https://github.com/your-org/your-repo/pull/42
+
+Thanks for contributing!
+
+The GitHub Team

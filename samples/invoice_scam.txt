@@ -1,0 +1,18 @@
+From: "Accounts Payable" <billing@quickbooks-invoices.xyz>
+Subject: Invoice #INV-2024-0892 — Payment Overdue
+
+Dear Account Holder,
+
+Please find the outstanding invoice attached to this email.
+
+See attached document: Invoice_2024_0892.pdf.exe
+
+Payment is overdue. Please update your payment details immediately to avoid service interruption.
+
+Wire transfer details have been updated. Please use the new bank account details below for all future payments.
+
+Urgent payment required — click the link below:
+https://tinyurl.com/pay-invoice-now
+
+Regards,
+Accounts Team

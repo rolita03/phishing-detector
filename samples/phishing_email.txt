@@ -1,0 +1,20 @@
+From: "PayPal Support" <support@paypa1.lv>
+Reply-To: collect@scam-domain.ru
+Subject: Urgent Action Required — Verify Your Account
+Received-SPF: fail
+DKIM-Signature: dkim=fail
+
+Dear Customer,
+
+We have detected suspicious activity on your PayPal account.
+Your account will be suspended within 24 hours unless you verify your account immediately.
+
+Click here to verify: http://192.168.10.5/paypal/login
+Or visit: http://www.paypa1.com/secure/verify
+
+Failure to respond will result in permanent account suspension.
+Urgent action required — do not ignore this email.
+
+Enter your password and confirm your identity to restore access.
+
+PayPal Security Team
